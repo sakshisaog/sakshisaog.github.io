@@ -60,8 +60,6 @@ MY-PORTFOLIO/
 
 ---
 
-## Screenshots
-
 ### About Section
 ![About](screenshots/about_screenshot.png)
 
